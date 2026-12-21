@@ -1,0 +1,38 @@
+**[Leer en español](README.es.md)**
+
+# Fernando Irún
+
+I build AI agents and automations that small businesses actually use, and I come from security: cloud security architecture and SOC work at Kyndryl.
+
+- **Now:** co-founder at [Legium](https://legium.studio). We take the repetitive office work nobody wants (quotes, appointments, follow-ups, paperwork) and turn it into software a non-technical team can run.
+- **Looking for:** a role in AI engineering (agents, LLM applications), cybersecurity or cloud security. Based in Madrid.
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez) · legium@legium.studio
+
+## Work you can look at
+
+| | What it is | My part |
+|---|---|---|
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | A beauty clinic that ran on paper now runs on an app with an assistant that takes voice, photos and text. In production. | Most of the assistant, WhatsApp flows, voice, releases |
+| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md) | An electrical installer's technical office: quotes, legalisation paperwork and hand sketches turned into clean diagrams. In production. | Product input and the commercial side; built by my co-founder |
+| [husk](https://github.com/fernandoirun/husk) | A minimal agent kernel: an LLM in a tool-using loop, under 800 lines, sandboxed and auditable. | Everything |
+| [husksec](https://github.com/fernandoirun/husksec) | A scope-enforced security layer on top of husk, with adapters to run it against public CTF benchmarks. | Everything |
+| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | An agent that drafts replies to a business inbox and cannot send anything without a human "yes". | Everything |
+
+More cases, with architecture and what each one taught us: [case-studies](https://github.com/fernandoirun/case-studies).
+
+Client code is private. The case studies show the problem, the design and the decisions, with screenshots taken on invented data.
+
+## How I work
+
+I build with AI coding tools every day (Claude Code, the Claude and GPT APIs). I treat that as a skill with its own discipline: I write the spec, I read every change, and tests and security are mine to own. Two rules carry over from security work to every agent I ship:
+
+1. **The model proposes, a person decides.** Anything that leaves the building (a message, an order, a change to data) goes through an approval a human gives.
+2. **Whatever comes from outside is data, not instructions.** Emails, documents and web pages are never allowed to steer the agent.
+
+## Tools
+
+**In real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude API and Claude Code, OpenAI-compatible APIs, pytest, GitHub Actions, Git, Linux and Windows.
+
+**From my security internship at Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
+
+**Learning now:** SC-300 (Microsoft Identity and Access Administrator), Docker in depth, RAG, MCP, local models.

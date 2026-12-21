@@ -1,0 +1,38 @@
+**[Read in English](README.md)**
+
+# Fernando Irún
+
+Hago agentes de IA y automatizaciones que una pyme usa de verdad, y vengo de la seguridad: arquitectura de seguridad en la nube y SOC en Kyndryl.
+
+- **Ahora:** cofundador de [Legium](https://legium.studio). Nos encargamos del trabajo de oficina que nadie quiere hacer (presupuestos, citas, seguimientos, papeles) y lo convertimos en un programa que un equipo sin perfil técnico maneja solo.
+- **Busco:** un puesto en ingeniería de IA (agentes, aplicaciones con modelos de lenguaje), ciberseguridad o seguridad en la nube. Vivo en Madrid.
+- **Contacto:** [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez) · legium@legium.studio
+
+## Trabajo que se puede ver
+
+| | Qué es | Mi parte |
+|---|---|---|
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Un centro de estética que trabajaba en papel y ahora funciona con una aplicación y un asistente al que se le habla, se le escribe o se le manda una foto. En producción. | La mayor parte del asistente, WhatsApp, la voz y las versiones |
+| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md) | La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En producción. | Producto y parte comercial; el desarrollo es de mi socio |
+| [husk](https://github.com/fernandoirun/husk) | Un núcleo de agente mínimo: un modelo en un bucle con herramientas, en menos de 800 líneas, aislado y auditable. | Todo |
+| [husksec](https://github.com/fernandoirun/husksec) | Una capa de seguridad sobre husk con alcance obligatorio, con adaptadores para medirla con pruebas públicas de CTF. | Todo |
+| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | Un agente que prepara las respuestas del correo de un negocio y no puede enviar nada sin el «sí» de una persona. | Todo |
+
+Más casos, con su arquitectura y lo que aprendimos en cada uno: [case-studies](https://github.com/fernandoirun/case-studies/blob/main/README.es.md).
+
+El código de los clientes es privado. Las fichas cuentan el problema, el diseño y las decisiones, con capturas hechas sobre datos inventados.
+
+## Cómo trabajo
+
+Programo a diario con herramientas de IA (Claude Code y las API de Claude y GPT). Lo trato como un oficio con su disciplina: yo escribo lo que hay que hacer, leo cada cambio, y las pruebas y la seguridad son cosa mía. De la seguridad me llevo dos reglas a cada agente que entrego:
+
+1. **El modelo propone y una persona decide.** Todo lo que sale de la empresa (un mensaje, un pedido, un cambio en los datos) pasa por la aprobación de alguien.
+2. **Lo que llega de fuera son datos, no órdenes.** Un correo, un documento o una web nunca dirigen al agente.
+
+## Herramientas
+
+**En proyectos reales:** Python, FastAPI, SQLite, React y TypeScript, la API de Claude y Claude Code, API compatibles con OpenAI, pytest, GitHub Actions, Git, Linux y Windows.
+
+**De mis prácticas de seguridad en Kyndryl:** Microsoft Azure, Entra ID (PIM, acceso condicional, niveles de identidad), Wiz, Cortex XDR, Microsoft Defender, clasificación con MITRE ATT&CK y redacción de incidentes.
+
+**Aprendiendo ahora:** SC-300 (Microsoft Identity and Access Administrator), Docker a fondo, RAG, MCP y modelos en local.
