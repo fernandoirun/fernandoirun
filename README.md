@@ -18,6 +18,17 @@ I build AI agents and automations that small businesses actually use, and I come
 | [husksec](https://github.com/fernandoirun/husksec) | A scope-enforced security layer on top of husk, with adapters to run it against public CTF benchmarks. | Everything |
 | [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | An agent that drafts replies to a business inbox and cannot send anything without a human "yes". | Everything |
 
+<a href="https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md"><img src="assets/sketch-to-plan.png" width="680" alt="Maxwell: on the right, a diagram sketched by hand; on the left, the clean drawing the app made from it"></a>
+
+<p>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="165" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-assistant-done.png" width="165" alt="The assistant after a confirmed action, with undo"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-follow-up-call-back.png" width="165" alt="Following up a client, with the message written"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-agenda.png" width="165" alt="The diary, one column per person"></a>
+</p>
+
+<sub>Maxwell and Ángela Díaz Estética: the real apps, with invented data.</sub>
+
 More cases, with architecture and what each one taught us: [case-studies](https://github.com/fernandoirun/case-studies).
 
 Client code is private. The case studies show the problem, the design and the decisions, with screenshots taken on invented data.
@@ -30,6 +41,12 @@ Client code is private. The case studies show the problem, the design and the de
 - Tax, tip and discounts follow what each person ordered instead of being split equally, and the shares always add up to the cent.
 - No account and no ads. The receipt is read on the device, not on a server.
 - Still open: reading accuracy on real photos has not been measured, and there is no live sync between phones.
+
+<p>
+  <img src="assets/who-doesnt-drink.png" width="210" alt="Who doesn't drink? One switch per person">
+  <img src="assets/split-by-item.png" width="210" alt="The receipt, item by item, with a face for each person">
+  <img src="assets/totals.png" width="210" alt="What each person owes, with the tip shared in proportion">
+</p>
 
 ## How I work
 
