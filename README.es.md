@@ -18,6 +18,17 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad, y vengo de la 
 | [husksec](https://github.com/fernandoirun/husksec) | Una capa de seguridad sobre husk con alcance obligatorio, con adaptadores para medirla con pruebas públicas de CTF. | Todo |
 | [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | Un agente que prepara las respuestas del correo de un negocio y no puede enviar nada sin el «sí» de una persona. | Todo |
 
+<a href="https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md"><img src="assets/sketch-to-plan.png" width="680" alt="Maxwell: a la derecha, un esquema dibujado a mano; a la izquierda, el plano limpio que hizo la aplicación"></a>
+
+<p>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: el día, con las próximas citas"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-assistant-done.png" width="145" alt="El asistente después de una acción confirmada, con deshacer"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-follow-up-call-back.png" width="145" alt="El seguimiento de una clienta, con el mensaje escrito"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-agenda.png" width="145" alt="La agenda, una columna por persona"></a>
+</p>
+
+<sub>Maxwell y Ángela Díaz Estética: las aplicaciones de verdad, con datos inventados.</sub>
+
 Más casos, con su arquitectura y lo que aprendimos en cada uno: [case-studies](https://github.com/fernandoirun/case-studies/blob/main/README.es.md).
 
 El código de los clientes es privado. Las fichas cuentan el problema, el diseño y las decisiones, con capturas hechas sobre datos inventados.
@@ -30,6 +41,12 @@ El código de los clientes es privado. Las fichas cuentan el problema, el diseñ
 - El IVA, la propina y los descuentos van según lo que ha pedido cada uno, no a partes iguales, y las cuentas cuadran siempre al céntimo.
 - Sin cuentas y sin anuncios. El ticket se lee en el propio dispositivo, no en un servidor.
 - Pendiente: falta medir cuánto acierta con fotos reales, y no hay sincronización en directo entre móviles.
+
+<p>
+  <img src="assets/who-doesnt-drink.png" width="32%" alt="¿Quién no bebe? Un interruptor por persona">
+  <img src="assets/split-by-item.png" width="32%" alt="El ticket, producto a producto, con una cara por persona">
+  <img src="assets/totals.png" width="32%" alt="Lo que le toca a cada uno, con la propina en proporción">
+</p>
 
 ## Cómo trabajo
 

@@ -21,10 +21,10 @@ I build AI agents and automations that small businesses actually use, and I come
 <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md"><img src="assets/sketch-to-plan.png" width="680" alt="Maxwell: on the right, a diagram sketched by hand; on the left, the clean drawing the app made from it"></a>
 
 <p>
-  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="165" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
-  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-assistant-done.png" width="165" alt="The assistant after a confirmed action, with undo"></a>
-  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-follow-up-call-back.png" width="165" alt="Following up a client, with the message written"></a>
-  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-agenda.png" width="165" alt="The diary, one column per person"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-assistant-done.png" width="145" alt="The assistant after a confirmed action, with undo"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-follow-up-call-back.png" width="145" alt="Following up a client, with the message written"></a>
+  <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-agenda.png" width="145" alt="The diary, one column per person"></a>
 </p>
 
 <sub>Maxwell and Ángela Díaz Estética: the real apps, with invented data.</sub>
@@ -43,9 +43,9 @@ Client code is private. The case studies show the problem, the design and the de
 - Still open: reading accuracy on real photos has not been measured, and there is no live sync between phones.
 
 <p>
-  <img src="assets/who-doesnt-drink.png" width="210" alt="Who doesn't drink? One switch per person">
-  <img src="assets/split-by-item.png" width="210" alt="The receipt, item by item, with a face for each person">
-  <img src="assets/totals.png" width="210" alt="What each person owes, with the tip shared in proportion">
+  <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
+  <img src="assets/split-by-item.png" width="32%" alt="The receipt, item by item, with a face for each person">
+  <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
 </p>
 
 ## How I work
