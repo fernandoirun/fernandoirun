@@ -12,7 +12,7 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad, y vengo de la 
 
 | | Qué es | Mi parte |
 |---|---|---|
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Un centro de estética que trabajaba en papel y ahora funciona con una aplicación y un asistente al que se le habla, se le escribe o se le manda una foto. En producción. | La mayor parte del asistente, WhatsApp, la voz y las versiones |
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Una aplicación para un centro de estética que trabajaba en papel, con un asistente al que se le habla, se le escribe o se le manda una foto. En piloto. | Codesarrollo: el prompt, las habilidades y el escudo del asistente, WhatsApp, las respuestas habladas y las versiones |
 | [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md) | La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En producción. | Producto y parte comercial; el desarrollo es de mi socio |
 | [husk](https://github.com/fernandoirun/husk) | Un núcleo de agente mínimo: un modelo en un bucle con herramientas, en menos de 800 líneas, aislado y auditable. | Todo |
 | [husksec](https://github.com/fernandoirun/husksec) | Una capa de seguridad sobre husk con alcance obligatorio, con adaptadores para medirla con pruebas públicas de CTF. | Todo |

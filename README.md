@@ -12,7 +12,7 @@ I build AI agents and automations that small businesses actually use, and I come
 
 | | What it is | My part |
 |---|---|---|
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | A beauty clinic that ran on paper now runs on an app with an assistant that takes voice, photos and text. In production. | Most of the assistant, WhatsApp flows, voice, releases |
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | An app for a beauty clinic that ran on paper, with an assistant that takes voice, photos and text. In pilot. | Co-developer: the assistant's prompt, skills and shield, WhatsApp, voice replies, releases |
 | [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md) | An electrical installer's technical office: quotes, legalisation paperwork and hand sketches turned into clean diagrams. In production. | Product input and the commercial side; built by my co-founder |
 | [husk](https://github.com/fernandoirun/husk) | A minimal agent kernel: an LLM in a tool-using loop, under 800 lines, sandboxed and auditable. | Everything |
 | [husksec](https://github.com/fernandoirun/husksec) | A scope-enforced security layer on top of husk, with adapters to run it against public CTF benchmarks. | Everything |
