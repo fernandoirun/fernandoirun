@@ -12,8 +12,8 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad, y vengo de la 
 
 | | Qué es | Mi parte |
 |---|---|---|
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Una aplicación para un centro de estética que trabajaba en papel, con un asistente al que se le habla, se le escribe o se le manda una foto. En piloto. | Codesarrollo: el prompt, las habilidades y el escudo del asistente, WhatsApp, las respuestas habladas y las versiones |
-| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md) | La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En producción. | Producto y parte comercial; el desarrollo es de mi socio |
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Una aplicación para un centro de estética que trabajaba en papel, con un asistente al que se le habla, se le escribe o se le manda una foto. En uso, todavía en desarrollo. | Codesarrollo: el prompt, las habilidades y el escudo del asistente, WhatsApp, las respuestas habladas y las versiones |
+| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md) | La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En producción. | Presupuestos de mantenimiento, documentación y parte comercial; la aplicación la construyó mi socio |
 | [husk](https://github.com/fernandoirun/husk) | Un núcleo de agente mínimo: un modelo en un bucle con herramientas, en menos de 800 líneas, aislado y auditable. | Todo |
 | [husksec](https://github.com/fernandoirun/husksec) | Una capa de seguridad sobre husk con alcance obligatorio, con adaptadores para medirla con pruebas públicas de CTF. | Todo |
 | [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | Un agente que prepara las respuestas del correo de un negocio y no puede enviar nada sin el «sí» de una persona. | Todo |
@@ -21,6 +21,15 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad, y vengo de la 
 Más casos, con su arquitectura y lo que aprendimos en cada uno: [case-studies](https://github.com/fernandoirun/case-studies/blob/main/README.es.md).
 
 El código de los clientes es privado. Las fichas cuentan el problema, el diseño y las decisiones, con capturas hechas sobre datos inventados.
+
+## En desarrollo
+
+**Una aplicación de gastos compartidos para grupos** (nombre por decidir). Le haces una foto al ticket y lo reparte artículo por artículo.
+
+- Todos empiezan en todos los productos; tocas una cara y esa persona deja de pagarlo. Con un toque, quien no bebe sale de todo el alcohol.
+- El IVA, la propina y los descuentos van según lo que ha pedido cada uno, no a partes iguales, y las cuentas cuadran siempre al céntimo.
+- Sin cuentas y sin anuncios. El ticket se lee en el propio dispositivo, no en un servidor.
+- Pendiente: falta medir cuánto acierta con fotos reales, y no hay sincronización en directo entre móviles.
 
 ## Cómo trabajo
 
