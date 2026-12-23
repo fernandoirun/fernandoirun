@@ -18,20 +18,17 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad. Antes hice pr�
 | [husksec](https://github.com/fernandoirun/husksec) | Un agente para pruebas de seguridad autorizadas: sus escáneres solo se lanzan contra los objetivos apuntados en un fichero. Sabe leer retos públicos de hacking (CTF); aún no hay resultados publicados. | Todo |
 | [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | Una demo que se puede ejecutar: prepara respuestas de correo y no puede enviar ninguna sin el visto bueno de una persona. Correos inventados y envío simulado. | Todo |
 
-<table>
-<tr>
-<td width="50%" valign="top"><b>Pídeselo a tu manera</b><br>Una persona del centro se lo pide, el asistente avisa de un choque y ella decide.<br><br>
+**Pídeselo a tu manera.** Una persona del centro se lo pide, el asistente avisa de un choque y ella decide.
 
 https://github.com/user-attachments/assets/7000e079-575c-454d-9e92-0ddd0a165a05
 
-</td>
-<td width="50%" valign="top"><b>Alguien intenta engañarlo, dos veces</b><br>Una orden escondida en un mensaje y un falso técnico.<br><br>
+<details>
+<summary><b>Alguien intenta engañarlo, dos veces.</b> Una orden escondida en un mensaje y un falso técnico.</summary>
+<br>
 
 https://github.com/user-attachments/assets/88895d1e-74fd-4db6-b622-ffb5ff6c4c19
 
-</td>
-</tr>
-</table>
+</details>
 
 [Ocho vídeos más](https://github.com/fernandoirun/case-studies/blob/main/README.es.md), de menos de 35 segundos y sin necesidad de sonido. Uno para empezar: [un boceto a mano convertido en un plano eléctrico limpio](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md#míralo-funcionando), con el motor que construyó Daniel.
 

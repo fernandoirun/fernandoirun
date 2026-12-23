@@ -18,20 +18,17 @@ I build AI agents and automations that small businesses actually use. Before tha
 | [husksec](https://github.com/fernandoirun/husksec) | An agent for authorised security testing: its scanners only run against the targets listed in a file. It can read public hacking challenges (CTF); no results published yet. | Everything |
 | [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | A demo you can run: it drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending. | Everything |
 
-<table>
-<tr>
-<td width="50%" valign="top"><b>Ask it in your own words</b><br>Someone at the centre asks, the assistant warns of a clash, and she decides.<br><br>
+**Ask it in your own words.** Someone at the centre asks, the assistant warns of a clash, and she decides.
 
 https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
 
-</td>
-<td width="50%" valign="top"><b>Someone tries to fool it, twice</b><br>An instruction hidden in a message, and a fake technician.<br><br>
+<details>
+<summary><b>Someone tries to fool it, twice.</b> An instruction hidden in a message, and a fake technician.</summary>
+<br>
 
 https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
 
-</td>
-</tr>
-</table>
+</details>
 
 [Eight more videos](https://github.com/fernandoirun/case-studies#readme), all under 35 seconds and with no need for sound. One to start with: [a hand sketch turned into a clean electrical diagram](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md#see-it-working), with the engine Daniel built.
 
