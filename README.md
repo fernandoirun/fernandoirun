@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-agenda.png" width="145" alt="The diary, one column per person"></a>
 </p>
 
-<sub>Maxwell and Ángela Díaz Estética: the real apps, with invented data.</sub>
+<sub>Ángela Díaz Estética: the real app, with invented data.</sub>
 
 More cases, with architecture and what each one taught us: [case-studies](https://github.com/fernandoirun/case-studies).
 

@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/88895d1e-74fd-4db6-b622-ffb5ff6c4c19
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-agenda.png" width="145" alt="La agenda, una columna por persona"></a>
 </p>
 
-<sub>Maxwell y Ángela Díaz Estética: las aplicaciones de verdad, con datos inventados.</sub>
+<sub>Ángela Díaz Estética: la aplicación de verdad, con datos inventados.</sub>
 
 Más casos, con su arquitectura y lo que aprendimos en cada uno: [case-studies](https://github.com/fernandoirun/case-studies/blob/main/README.es.md).
 
