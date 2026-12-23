@@ -2,23 +2,38 @@
 
 # Fernando Irún
 
-I build AI agents and automations that small businesses actually use, and I come from security: cloud security architecture and SOC work at Kyndryl.
+I build AI agents and automations that small businesses actually use. Before that I did a security internship at Kyndryl, in cloud security architecture and in the SOC.
 
-- **Now:** co-founder at [Legium](https://legium.studio). We take the repetitive office work nobody wants (quotes, appointments, follow-ups, paperwork) and turn it into software a non-technical team can run.
-- **Looking for:** a role in AI engineering (agents, LLM applications), cybersecurity or cloud security. Based in Madrid.
-- **Contact:** [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez) · legium@legium.studio
+- **Do you run a company?** Start with [ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md): three minutes, no technical knowledge needed. At [Legium](https://legium.studio) there are two of us, Daniel Alarcón and me, and we take on the office work nobody wants: quotes, appointments, follow-ups, paperwork. Write to legium@legium.studio.
+- **Are you hiring?** I am looking for a role in AI engineering (agents, LLM applications), cybersecurity or cloud security. Based in Madrid. You can reach me on [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez).
 
 ## Work you can look at
 
 | | What it is | My part |
 |---|---|---|
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | An app for a beauty clinic that ran on paper, with an assistant that takes voice, photos and text. In use, still in development. | Co-developer: the assistant's prompt, skills and shield, WhatsApp, voice replies, releases |
-| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md) | An electrical installer's technical office: quotes, legalisation paperwork and hand sketches turned into clean diagrams. In production. | Maintenance quoting, documentation and the commercial side; built by my co-founder |
-| [husk](https://github.com/fernandoirun/husk) | A minimal agent kernel: an LLM in a tool-using loop, under 800 lines, sandboxed and auditable. | Everything |
-| [husksec](https://github.com/fernandoirun/husksec) | A scope-enforced security layer on top of husk, with adapters to run it against public CTF benchmarks. | Everything |
-| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | An agent that drafts replies to a business inbox and cannot send anything without a human "yes". | Everything |
+| [**How I build AI agents**](https://github.com/fernandoirun/how-i-build-ai-agents) | A guide in five short chapters: what the AI decides and what it does not, skills, security, testing, and ten questions for any company. With videos and a worked example. | Everything |
+| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | An app for a beauty centre that ran on paper, with an assistant that takes voice, photos and text. Delivered, still in development. | Built together with [Daniel Alarcón](https://github.com/DAJA24). Mine: the assistant's instructions, skills and shield, WhatsApp, spoken replies, releases |
+| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md) | An electrical installer's technical office: quotes, certification paperwork and hand sketches turned into clean diagrams. In use. | Designed and built by Daniel. I helped with maintenance quoting, documentation and the commercial side |
+| [husk](https://github.com/fernandoirun/husk) | A minimal agent built from scratch, in under 800 lines. It runs commands in an isolated container and logs every step. | Everything |
+| [husksec](https://github.com/fernandoirun/husksec) | An agent for authorised security testing: its scanners only run against the targets listed in a file. It can read public hacking challenges (CTF); no results published yet. | Everything |
+| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | A demo you can run: it drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending. | Everything |
 
-<a href="https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md"><img src="assets/sketch-to-plan.png" width="680" alt="Maxwell: on the right, a diagram sketched by hand; on the left, the clean drawing the app made from it"></a>
+<table>
+<tr>
+<td width="50%" valign="top"><b>Ask it in your own words</b><br>Someone at the centre asks, the assistant warns of a clash, and she decides.<br><br>
+
+https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
+
+</td>
+<td width="50%" valign="top"><b>Someone tries to fool it, twice</b><br>An instruction hidden in a message, and a fake technician.<br><br>
+
+https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
+
+</td>
+</tr>
+</table>
+
+[Eight more videos](https://github.com/fernandoirun/case-studies#readme), all under 35 seconds and with no need for sound. One to start with: [a hand sketch turned into a clean electrical diagram](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md#see-it-working), with the engine Daniel built.
 
 <p>
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
@@ -33,27 +48,12 @@ More cases, with architecture and what each one taught us: [case-studies](https:
 
 Client code is private. The case studies show the problem, the design and the decisions, with screenshots taken on invented data.
 
-## In development
-
-**A shared-expenses app for groups** (name to be decided). You photograph the receipt and split it item by item.
-
-- Everyone starts on every item; tap a face and that person stops paying for it. One tap takes the people who don't drink off all the alcohol.
-- Tax, tip and discounts follow what each person ordered instead of being split equally, and the shares always add up to the cent.
-- No account and no ads. The receipt is read on the device, not on a server.
-- Still open: reading accuracy on real photos has not been measured, and there is no live sync between phones.
-
-<p>
-  <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
-  <img src="assets/split-by-item.png" width="32%" alt="The receipt, item by item, with a face for each person">
-  <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
-</p>
-
 ## How I work
 
-I build with AI coding tools every day (Claude Code, the Claude and GPT APIs). I treat that as a skill with its own discipline: I write the spec, I read every change, and tests and security are mine to own. Two rules carry over from security work to every agent I ship:
+I build with AI coding tools every day (Claude Code, the Claude and GPT APIs). I treat that as a skill with its own discipline: I write the spec and I read every change. Testing it and checking its security is my job, not the AI's. Two rules from security go into my client work:
 
-1. **The model proposes, a person decides.** Anything that leaves the building (a message, an order, a change to data) goes through an approval a human gives.
-2. **Whatever comes from outside is data, not instructions.** Emails, documents and web pages are never allowed to steer the agent.
+1. **The model proposes, a person decides.** What matters (a message, an order, money, health data) waits for a person's approval. Only small things that can be undone may run on their own, and only if that person has turned it on.
+2. **Whatever comes from outside is data, not instructions.** A model can still be fooled by an email or a web page, so what it can do is limited by the program, not by its good judgement.
 
 ## Tools
 
@@ -62,3 +62,13 @@ I build with AI coding tools every day (Claude Code, the Claude and GPT APIs). I
 **From my security internship at Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
 
 **Learning now:** SC-300 (Microsoft Identity and Access Administrator), Docker in depth, RAG, MCP, local models.
+
+## In development
+
+**A shared-expenses app for groups** (name to be decided). You photograph the receipt and split it item by item: tap a face and that person stops paying for it, and, with one tap, the people who don't drink pay nothing towards the alcohol. Tax, tip and discounts follow what each person ordered. No account, no ads, and the receipt is read on the phone itself. Still to do: measuring how well it reads real photos.
+
+<p>
+  <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
+  <img src="assets/split-by-item.png" width="32%" alt="The receipt, item by item, with a face for each person">
+  <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
+</p>
