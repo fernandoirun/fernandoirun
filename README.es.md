@@ -9,15 +9,6 @@ Hago agentes de IA y automatizaciones que una pyme usa de verdad. Antes hice pr�
 
 ## Trabajo que se puede ver
 
-| | Qué es | Mi parte |
-|---|---|---|
-| [**Cómo construyo agentes de IA**](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/README.es.md) | Una guía en cinco capítulos cortos: qué decide la IA y qué no, habilidades, seguridad, pruebas y diez preguntas para cualquier empresa. Con vídeos y un ejemplo completo. | Todo |
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md) | Una aplicación para un centro de estética que trabajaba en papel, con un asistente al que se le habla, se le escribe o se le manda una foto. Entregada, todavía en desarrollo. | La hacemos juntos [Daniel Alarcón](https://github.com/DAJA24) y yo. Lo mío: las instrucciones, las habilidades y el escudo del asistente, WhatsApp, las respuestas habladas y las versiones |
-| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md) | La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En uso. | La diseñó y la construyó Daniel. Yo ayudé con los presupuestos de mantenimiento, la documentación y la parte comercial |
-| [husk](https://github.com/fernandoirun/husk) | Un agente mínimo hecho desde cero, en menos de 800 líneas. Ejecuta las órdenes en un contenedor aislado y deja registrado cada paso. | Todo |
-| [husksec](https://github.com/fernandoirun/husksec) | Un agente para pruebas de seguridad autorizadas: sus escáneres solo se lanzan contra los objetivos apuntados en un fichero. Sabe leer retos públicos de hacking (CTF); aún no hay resultados publicados. | Todo |
-| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | Una demo que se puede ejecutar: prepara respuestas de correo y no puede enviar ninguna sin el visto bueno de una persona. Correos inventados y envío simulado. | Todo |
-
 **Pídeselo a tu manera.** Una persona del centro se lo pide, el asistente avisa de un choque y ella decide.
 
 https://github.com/user-attachments/assets/7000e079-575c-454d-9e92-0ddd0a165a05
@@ -31,6 +22,13 @@ https://github.com/user-attachments/assets/88895d1e-74fd-4db6-b622-ffb5ff6c4c19
 </details>
 
 [Ocho vídeos más](https://github.com/fernandoirun/case-studies/blob/main/README.es.md), de menos de 35 segundos y sin necesidad de sonido. Uno para empezar: [un boceto a mano convertido en un plano eléctrico limpio](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md#míralo-funcionando), con el motor que construyó Daniel.
+
+- **[Cómo construyo agentes de IA](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/README.es.md)**. Una guía en cinco capítulos cortos: qué decide la IA y qué no, habilidades, seguridad, pruebas y diez preguntas para cualquier empresa. Con vídeos y un ejemplo completo. Es todo mío.
+- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md)**. Una aplicación para un centro de estética que trabajaba en papel, con un asistente al que se le habla, se le escribe o se le manda una foto. Entregada, todavía en desarrollo. La hacemos juntos [Daniel Alarcón](https://github.com/DAJA24) y yo. *Mi parte:* las instrucciones, las habilidades y el escudo del asistente, WhatsApp, las respuestas habladas y las versiones.
+- **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md)**. La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En uso. La diseñó y la construyó Daniel. *Mi parte:* ayudar con los presupuestos de mantenimiento, la documentación y la parte comercial.
+- **[husk](https://github.com/fernandoirun/husk)**. Un agente mínimo hecho desde cero, en menos de 800 líneas. Ejecuta las órdenes en un contenedor aislado y deja registrado cada paso. Es todo mío.
+- **[husksec](https://github.com/fernandoirun/husksec)**. Un agente para pruebas de seguridad autorizadas: sus escáneres solo se lanzan contra los objetivos apuntados en un fichero. Sabe leer retos públicos de hacking (CTF); aún no hay resultados publicados. Es todo mío.
+- **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. Una demo que se puede ejecutar: prepara respuestas de correo y no puede enviar ninguna sin el visto bueno de una persona. Correos inventados y envío simulado. Es todo mío.
 
 <p>
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: el día, con las próximas citas"></a>

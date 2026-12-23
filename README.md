@@ -9,15 +9,6 @@ I build AI agents and automations that small businesses actually use. Before tha
 
 ## Work you can look at
 
-| | What it is | My part |
-|---|---|---|
-| [**How I build AI agents**](https://github.com/fernandoirun/how-i-build-ai-agents) | A guide in five short chapters: what the AI decides and what it does not, skills, security, testing, and ten questions for any company. With videos and a worked example. | Everything |
-| [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md) | An app for a beauty centre that ran on paper, with an assistant that takes voice, photos and text. Delivered, still in development. | Built together with [Daniel Alarcón](https://github.com/DAJA24). Mine: the assistant's instructions, skills and shield, WhatsApp, spoken replies, releases |
-| [Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md) | An electrical installer's technical office: quotes, certification paperwork and hand sketches turned into clean diagrams. In use. | Designed and built by Daniel. I helped with maintenance quoting, documentation and the commercial side |
-| [husk](https://github.com/fernandoirun/husk) | A minimal agent built from scratch, in under 800 lines. It runs commands in an isolated container and logs every step. | Everything |
-| [husksec](https://github.com/fernandoirun/husksec) | An agent for authorised security testing: its scanners only run against the targets listed in a file. It can read public hacking challenges (CTF); no results published yet. | Everything |
-| [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) | A demo you can run: it drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending. | Everything |
-
 **Ask it in your own words.** Someone at the centre asks, the assistant warns of a clash, and she decides.
 
 https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
@@ -31,6 +22,13 @@ https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
 </details>
 
 [Eight more videos](https://github.com/fernandoirun/case-studies#readme), all under 35 seconds and with no need for sound. One to start with: [a hand sketch turned into a clean electrical diagram](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md#see-it-working), with the engine Daniel built.
+
+- **[How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents)**. A guide in five short chapters: what the AI decides and what it does not, skills, security, testing, and ten questions for any company. With videos and a worked example. All mine.
+- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)**. An app for a beauty centre that ran on paper, with an assistant that takes voice, photos and text. Delivered, still in development. Built together with [Daniel Alarcón](https://github.com/DAJA24). *My part:* the assistant's instructions, skills and shield, WhatsApp, spoken replies, releases.
+- **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md)**. An electrical installer's technical office: quotes, certification paperwork and hand sketches turned into clean diagrams. In use. Designed and built by Daniel. *My part:* helping with maintenance quoting, documentation and the commercial side.
+- **[husk](https://github.com/fernandoirun/husk)**. A minimal agent built from scratch, in under 800 lines. It runs commands in an isolated container and logs every step. All mine.
+- **[husksec](https://github.com/fernandoirun/husksec)**. An agent for authorised security testing: its scanners only run against the targets listed in a file. It can read public hacking challenges (CTF); no results published yet. All mine.
+- **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. A demo you can run: it drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending. All mine.
 
 <p>
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
