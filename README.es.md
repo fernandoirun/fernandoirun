@@ -33,7 +33,7 @@ Vengo de sistemas y seguridad. Terminé Administración de Sistemas y Redes (ASI
 1. **Hay cosas que siempre esperan a una persona.** Un mensaje, un pedido, dinero o datos de salud. Lo pequeño que se puede deshacer solo va por su cuenta si esa persona lo ha activado.
 2. **Lo que llega de fuera son datos, no órdenes.** Aun así, un correo puede engañar a un modelo. Por eso lo que puede hacer lo limita el programa, no su buen criterio.
 
-Programo a diario con IA: Claude Code y las API de Claude y GPT. Yo decido qué tiene que hacer el programa y qué no puede hacer nunca, y las pruebas automáticas son cómo sé que lo cumple.
+Programo a diario con IA, con Claude Code. Yo decido qué tiene que hacer el programa y qué no puede hacer nunca, y las pruebas automáticas son cómo sé que lo cumple.
 
 **Míralo funcionando.** Se le pide algo para la agenda, avisa de un choque de horas, y quien lo usa decide.
 
@@ -130,12 +130,12 @@ Le haces una foto al ticket y lo repartes artículo por artículo: tocas una car
 
 - **Legium**, fundador, con Daniel Alarcón. Madrid, desde 2026.
 - **Kyndryl**, prácticas a jornada completa, de enero a julio de 2026. Unos cinco meses en arquitectura de seguridad Zero Trust en la nube y dos en el SOC.
-- **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**, Madrid, 2024 a 2026. Nota media, 8,9. Proyecto final, una arquitectura de red segura: 10.
+- **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**, Madrid, 2024 a 2026. Nota media, 8,61. Proyecto final, una arquitectura de red segura: 9.
 - **IT Specialist, Network Security** (Certiport, 2025). Inglés B2.
 
-**Lo que uso en proyectos reales:** Python, FastAPI, SQLite, React y TypeScript, la API de Claude y Claude Code, API compatibles con OpenAI, pytest, GitHub Actions, Git, Linux y Windows.
+**Lo que uso en proyectos reales:** Python, FastAPI, SQLite, React y TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux y Windows.
 
-**En mis propios repositorios:** Docker, n8n, PostgreSQL, Caddy, Prometheus y Grafana, modelos en local con Ollama.
+**En mis propios repositorios:** la API de Claude, Docker, n8n, PostgreSQL, Caddy, Prometheus y Grafana, modelos en local con Ollama.
 
 **De Kyndryl:** Microsoft Azure, Entra ID (PIM, acceso condicional, niveles de identidad), Wiz, Cortex XDR, Microsoft Defender, clasificación con MITRE ATT&CK y redacción de incidentes.
 

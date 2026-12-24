@@ -33,7 +33,7 @@ I come from systems and security. I finished a higher vocational degree in syste
 1. **Some things always wait for a person.** A message, an order, money or health data. Small things that can be undone run on their own only if that person has turned it on.
 2. **Whatever comes from outside is data, not instructions.** An email can still fool a model, so what it can do is limited by the program, not by its good judgement.
 
-I code with AI every day: Claude Code, and the Claude and GPT APIs. I decide what the program has to do and what it must never do, and the automated tests are how I know it does.
+I code with AI every day, with Claude Code. I decide what the program has to do and what it must never do, and the automated tests are how I know it does.
 
 **Watch it work.** Someone asks for something in the diary, the assistant warns of a clash, and they decide.
 
@@ -130,12 +130,12 @@ You photograph the receipt and split it item by item: tap a face and that person
 
 - **Legium**, founder, with Daniel Alarcón. Madrid, since 2026.
 - **Kyndryl**, full-time internship, January to July 2026. About five months in Zero Trust security architecture for the cloud and two in the SOC.
-- **Systems and network administration** (ASIR, Spanish higher vocational degree), Madrid, 2024 to 2026. Final average 8.9 out of 10. Final project, a secure network architecture: 10.
+- **Systems and network administration** (ASIR, Spanish higher vocational degree), Madrid, 2024 to 2026. Final average 8.61 out of 10. Final project, a secure network architecture: 9.
 - **IT Specialist, Network Security** (Certiport, 2025). English B2.
 
-**Tools I use in real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude API and Claude Code, OpenAI-compatible APIs, pytest, GitHub Actions, Git, Linux and Windows.
+**Tools I use in real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux and Windows.
 
-**In my own repositories:** Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
+**In my own repositories:** the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
 
 **From Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
 
