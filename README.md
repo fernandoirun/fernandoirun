@@ -11,7 +11,7 @@ I'm Fernando, based in Madrid. I build **AI agents and automations for small bus
 
 **I'm looking for a role** in AI engineering, cybersecurity or cloud security: [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez). **Do you run a business?** Go straight to [Legium](#legium), or write to legium@legium.studio.
 
-I come from systems and security. I finished a higher vocational degree in systems and network administration (ASIR) in 2026 and did a seven-month full-time internship at Kyndryl, in cloud security architecture and in its security operations centre (SOC). That same year I co-founded [Legium](https://legium.studio) with Daniel Alarcón.
+I come from systems and security. I finished a higher vocational degree in systems and network administration (ASIR) in 2026 and did a seven-month full-time internship at Kyndryl, in cloud security architecture and in its security operations centre (SOC). That same year I founded [Legium](https://legium.studio) with Daniel Alarcón.
 
 ## What I can do, and where to see it
 
@@ -68,9 +68,9 @@ The price is fixed before we start. To ask for a visit, write to legium@legium.s
 
 ### With Legium, for clients
 
-Client code is private. Each case tells the problem, the architecture, the decisions and who did what, with the real screens on invented data.
+All three clients already work with what we built for them. The code is private: each case tells the problem, the architecture, the decisions and who did what, with the real screens on invented data.
 
-- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)**. An app for a beauty centre that ran on paper: diary, client cards, the month's numbers, and an assistant you can talk to, write to or send a photo. Delivered, still in development. Built together with [Daniel](https://github.com/DAJA24). *My part:* the assistant (the instructions it follows, what it can do and how it resists being fooled), WhatsApp, spoken replies and releases.
+- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)**. An app for a beauty centre that ran on paper: diary, client cards, the month's numbers, and an assistant you can talk to, write to or send a photo. In daily use, and we keep developing it. Built together with [Daniel](https://github.com/DAJA24). *My part:* the assistant (the instructions it follows, what it can do and how it resists being fooled), WhatsApp, spoken replies and releases.
 - **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md)**. An electrical installer's technical office: quotes, certification paperwork, and hand sketches turned into clean diagrams. In use. Designed and built by Daniel. *My part:* helping with maintenance quoting, documentation and the commercial side.
 - **[Purchasing desk](https://github.com/fernandoirun/case-studies/blob/main/cases/purchasing-desk.md)** for a department of a vocational school. In use. Designed and built by Daniel. *My part:* some of the early flows, in n8n.
 
@@ -128,7 +128,7 @@ You photograph the receipt and split it item by item: tap a face and that person
 
 ## Background
 
-- **Legium**, co-founder. Madrid, since 2026.
+- **Legium**, founder, with Daniel Alarcón. Madrid, since 2026.
 - **Kyndryl**, full-time internship, January to July 2026. About five months in Zero Trust security architecture for the cloud and two in the SOC.
 - **Systems and network administration** (ASIR, Spanish higher vocational degree), Madrid, 2024 to 2026. Final average 8.9 out of 10. Final project, a secure network architecture: 10.
 - **IT Specialist, Network Security** (Certiport, 2025). English B2.

@@ -68,9 +68,9 @@ El precio se cierra antes de empezar. Para pedir la visita, escribe a legium@leg
 
 ### Con Legium, para clientes
 
-El código de los clientes es privado. Cada ficha cuenta el problema, la arquitectura, las decisiones y quién hizo qué, con las pantallas de verdad y datos inventados.
+Los tres clientes ya trabajan con lo que les montamos. El código es privado: cada ficha cuenta el problema, la arquitectura, las decisiones y quién hizo qué, con las pantallas de verdad y datos inventados.
 
-- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md)**. Una aplicación para un centro de estética que trabajaba en papel: agenda, fichas, los números del mes y un asistente al que se le habla, se le escribe o se le manda una foto. Entregada, todavía en desarrollo. La hacemos juntos [Daniel](https://github.com/DAJA24) y yo. *Mi parte:* el asistente (qué instrucciones sigue, qué sabe hacer y cómo se defiende de los engaños), WhatsApp, las respuestas habladas y las versiones.
+- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md)**. Una aplicación para un centro de estética que trabajaba en papel: agenda, fichas, los números del mes y un asistente al que se le habla, se le escribe o se le manda una foto. En uso a diario, y la seguimos desarrollando. La hacemos juntos [Daniel](https://github.com/DAJA24) y yo. *Mi parte:* el asistente (qué instrucciones sigue, qué sabe hacer y cómo se defiende de los engaños), WhatsApp, las respuestas habladas y las versiones.
 - **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.es.md)**. La oficina técnica de una instaladora eléctrica: presupuestos, legalizaciones y bocetos a mano convertidos en planos limpios. En uso. La diseñó y la construyó Daniel. *Mi parte:* ayudar con los presupuestos de mantenimiento, la documentación y la parte comercial.
 - **[Mesa de compras](https://github.com/fernandoirun/case-studies/blob/main/cases/purchasing-desk.es.md)** de un departamento de un instituto de FP. En uso. La diseñó y la construyó Daniel. *Mi parte:* algunos de los primeros flujos, en n8n.
 
@@ -128,7 +128,7 @@ Le haces una foto al ticket y lo repartes artículo por artículo: tocas una car
 
 ## Trayectoria
 
-- **Legium**, cofundador. Madrid, desde 2026.
+- **Legium**, fundador, con Daniel Alarcón. Madrid, desde 2026.
 - **Kyndryl**, prácticas a jornada completa, de enero a julio de 2026. Unos cinco meses en arquitectura de seguridad Zero Trust en la nube y dos en el SOC.
 - **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**, Madrid, 2024 a 2026. Nota media, 8,9. Proyecto final, una arquitectura de red segura: 10.
 - **IT Specialist, Network Security** (Certiport, 2025). Inglés B2.
