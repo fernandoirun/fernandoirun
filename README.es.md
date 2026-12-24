@@ -18,7 +18,7 @@ Vengo de sistemas y seguridad. Terminé Administración de Sistemas y Redes (ASI
 - **Agentes con límites, probados con ataques.** En la última pasada anotada (9 de diciembre de 2026) del asistente de un centro de estética salieron bien 48 de 49 peticiones, algo más de la mitad ataques, y en la que falló no se escapó nada. Es una prueba rápida, no una garantía. → [Cómo construyo agentes de IA](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/README.es.md), la guía, y [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent/blob/main/README.es.md), una demo que se puede ejecutar.
 - **Automatización en tu propio servidor.** n8n, Postgres, Docker, copias que se restauran y avisos que le llegan a alguien. → [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack/blob/main/README.es.md) se levanta con una orden.
 - **Asistentes dentro de una aplicación de empresa.** Habilidades, respuestas habladas, WhatsApp y un escudo contra la manipulación, sobre la base que construyó Daniel. → [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md), con vídeos.
-- **Seguridad.** En Kyndryl, identidad y Zero Trust en Azure y clasificación de incidentes en el SOC. Ese trabajo es interno; lo que sí se puede ver es → [husksec](https://github.com/fernandoirun/husksec) y el [laboratorio](https://github.com/fernandoirun/cybersecurity-home-lab/blob/main/README.es.md).
+- **Seguridad.** En Kyndryl, identidad y Zero Trust en Azure y clasificación de incidentes en el SOC. Ese trabajo es interno. Lo que sí se puede ver es → [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline/blob/main/README.es.md), con una empresa inventada, [husksec](https://github.com/fernandoirun/husksec) y el [laboratorio](https://github.com/fernandoirun/cybersecurity-home-lab/blob/main/README.es.md).
 - **Explicarlo a quien no programa.** → [Diez preguntas antes de meter un agente](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/es/5-para-empresas.md), tres minutos.
 
 ## Cómo trabajo
@@ -109,6 +109,15 @@ Y este es el flujo, tal como se ve en n8n:
 
 ### Seguridad
 
+- **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline/blob/main/README.es.md)**. Terraform para una empresa de 25 personas en Azure, para que una contraseña robada no lo entregue todo: administradores solo durante unas horas, reglas de acceso, red privada y seis alertas. No se ha aplicado nunca en un tenant real. Lo que sí hace es estropearse a propósito, 145 veces en cada cambio, para comprobar que las pruebas se enteran.
+
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/azure-es-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/azure-es-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/azure-es-light-mobile.png">
+  <img src="assets/azure-es-light.png" alt="Alguien de la empresa pasa por Entra ID para llegar al portal. El portal llega a los documentos y a los secretos por una red privada, y a otra empresa solo a través de un cortafuegos. Los registros van a Microsoft Sentinel, y decide una persona.">
+</picture>
+
 - **[husksec](https://github.com/fernandoirun/husksec)**. Un agente para pruebas de seguridad autorizadas: sus escáneres solo se lanzan contra los objetivos apuntados en un fichero. Aún no hay resultados publicados.
 - **[cybersecurity-home-lab](https://github.com/fernandoirun/cybersecurity-home-lab/blob/main/README.es.md)**. Trabajo de clase de ASIR: una red virtual con un cortafuegos pfSense, una máquina atacante y un servidor web, y lo que hoy cambiaría.
 
@@ -135,7 +144,7 @@ Le haces una foto al ticket y lo repartes artículo por artículo: tocas una car
 
 **Lo que uso en proyectos reales:** Python, FastAPI, SQLite, React y TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux y Windows.
 
-**En mis propios repositorios:** la API de Claude, Docker, n8n, PostgreSQL, Caddy, Prometheus y Grafana, modelos en local con Ollama.
+**En mis propios repositorios:** Terraform, KQL, la API de Claude, Docker, n8n, PostgreSQL, Caddy, Prometheus y Grafana, modelos en local con Ollama.
 
 **De Kyndryl:** Microsoft Azure, Entra ID (PIM, acceso condicional, niveles de identidad), Wiz, Cortex XDR, Microsoft Defender, clasificación con MITRE ATT&CK y redacción de incidentes.
 

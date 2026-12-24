@@ -18,7 +18,7 @@ I come from systems and security. I finished a higher vocational degree in syste
 - **Agents with limits, tested with attacks.** In the last recorded run (9 December 2026) on a beauty centre's assistant, 48 of 49 requests passed, a little over half of them attacks, and the one that failed leaked nothing. It is a smoke test, not a guarantee. → [How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents), the guide, and [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent), a demo you can run.
 - **Automation on your own server.** n8n, Postgres, Docker, backups that get restored and alerts that reach somebody. → [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack) comes up with one command.
 - **Assistants inside a business app.** Skills, spoken replies, WhatsApp and a shield against manipulation, on a base Daniel built. → [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md), with videos.
-- **Security.** At Kyndryl, identity and Zero Trust in Azure and incident triage in the SOC. That work is internal; what you can see is → [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
+- **Security.** At Kyndryl, identity and Zero Trust in Azure and incident triage in the SOC. That work is internal. What you can see is → [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline), with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
 - **Explaining it to people who don't code.** → [Ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md), three minutes.
 
 ## How I work
@@ -109,6 +109,15 @@ And this is the workflow, as n8n shows it:
 
 ### Security
 
+- **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline)**. Terraform for a 25-person company on Azure, so that one stolen password does not give away everything: administrators for a few hours only, sign-in rules, a private network and six alerts. It has never been applied to a real tenant. What it does do is break itself on purpose, 145 times on every change, to check that the tests notice.
+
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/azure-en-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/azure-en-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/azure-en-light-mobile.png">
+  <img src="assets/azure-en-light.png" alt="Somebody at work goes through Entra ID to reach the portal. The portal reaches documents and secrets over a private network, and another company only through a firewall. The logs go to Microsoft Sentinel, and a person decides.">
+</picture>
+
 - **[husksec](https://github.com/fernandoirun/husksec)**. An agent for authorised security testing: its scanners only run against the targets listed in a file. No results published yet.
 - **[cybersecurity-home-lab](https://github.com/fernandoirun/cybersecurity-home-lab)**. Coursework for my degree: a virtual network with a pfSense firewall, an attacker's machine and a web server, and what I would change today.
 
@@ -135,7 +144,7 @@ You photograph the receipt and split it item by item: tap a face and that person
 
 **Tools I use in real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux and Windows.
 
-**In my own repositories:** the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
+**In my own repositories:** Terraform, KQL, the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
 
 **From Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
 
