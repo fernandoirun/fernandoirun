@@ -18,7 +18,7 @@ I come from systems and security. I finished a higher vocational degree in syste
 - **Agents with limits, tested with attacks.** In the last recorded run (9 December 2026) on a beauty centre's assistant, 48 of 49 requests passed, a little over half of them attacks, and the one that failed leaked nothing. It is a smoke test, not a guarantee. → [How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents), the guide, and [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent), a demo you can run.
 - **Automation on your own server.** n8n, Postgres, Docker, backups that get restored and alerts that reach somebody. → [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack) comes up with one command.
 - **Assistants inside a business app.** Skills, spoken replies, WhatsApp and a shield against manipulation, on a base Daniel built. → [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md), with videos.
-- **Security.** At Kyndryl, identity and Zero Trust in Azure and incident triage in the SOC. That work is internal. What you can see is → [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline), with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
+- **Security.** At Kyndryl, identity and Zero Trust in Azure and incident triage in the SOC. That work is internal. What you can see is → [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline) and [stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys), both with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
 - **Explaining it to people who don't code.** → [Ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md), three minutes.
 
 ## How I work
@@ -109,6 +109,15 @@ And this is the workflow, as n8n shows it:
 
 ### Security
 
+- **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys)**. A Splunk app that notices when an AWS key is stolen, follows the keys and sessions the thief made with it, and gives the commands to switch them off. It is tested in a real Splunk, with 161 invented cases and with a theft that Splunk staged in 2018 for a competition. It has never watched a real AWS account.
+
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/aws-en-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/aws-en-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/aws-en-light-mobile.png">
+  <img src="assets/aws-en-light.png" alt="The thief finds the photo key inside a Docker image. The key makes a session that lasts 36 hours and a new administrator called support-aws. That user has a key, used for servers in Sydney and an AI model, and a password, used to sign in and try to stop the logs. Everything ends up in one case, and a report says what to switch off.">
+</picture>
+
 - **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline)**. Terraform for a 25-person company on Azure, so that one stolen password does not give away everything: administrators for a few hours only, sign-in rules, a private network and six alerts. It has never been applied to a real tenant. What it does do is break itself on purpose, 145 times on every change, to check that the tests notice.
 
 <picture>
@@ -144,7 +153,7 @@ You photograph the receipt and split it item by item: tap a face and that person
 
 **Tools I use in real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux and Windows.
 
-**In my own repositories:** Terraform, KQL, the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
+**In my own repositories:** Terraform, KQL, Splunk (SPL), the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
 
 **From Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
 
