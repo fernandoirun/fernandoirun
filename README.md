@@ -4,72 +4,29 @@
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/hero-en-dark.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-en-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/hero-en-light-mobile.png">
-  <img src="assets/hero-en-light.png" alt="Fernando Irún. AI agents and automation, with a security mindset. The AI proposes, a person decides. Beside it, an example with invented text: an enquiry, the AI's draft, three checks, and two buttons, send or don't send.">
+  <img src="assets/hero-en-light.png" alt="Fernando Irún. AI agents and automation, with a security mindset.">
 </picture>
 
-I'm Fernando and I live in Madrid. I build **AI agents and automations for small businesses**. I mostly work on what each agent is allowed to do, and on testing it.
+Hi, I'm Fernando, from Madrid. Daniel Alarcón and I have a small company, [Legium](https://legium.studio), where we build AI agents and automations for businesses with a lot of paperwork.
 
-**I'm looking for a role** in AI engineering, cybersecurity or cloud security: [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez). If you run a business, go straight to [Legium](#legium) or write to legium@legium.studio.
-
-I come from systems and security. I finished a higher vocational degree in systems and network administration (ASIR) in 2026 and did a seven-month full-time internship at Kyndryl, in cloud security architecture and in its security operations centre (SOC). That same year I founded [Legium](https://legium.studio) with Daniel Alarcón.
-
-## Areas I work in
-
-- AI agents with limits, tested with attacks. A beauty centre's assistant passed 48 of 49 requests in the last recorded run (9 December 2026). A little over half were attacks, and the one that failed leaked nothing. It's only a smoke test, so it doesn't prove that the assistant is safe. I explain the method in [How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents), and [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) is a demo you can run.
-- Automation on your own server, with n8n, Postgres, Docker, alerts by email and backups that are restored in every test run. The example is [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack), which comes up with one command.
-- Assistants inside a business app: skills, spoken replies, WhatsApp and a shield against manipulation, on a base Daniel built. You can see it in the videos of [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md).
-- Security. At Kyndryl I worked on identity and Zero Trust in Azure and on incident triage in the SOC, but that work is internal. My public projects are [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline) and [stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys), both with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
-- Explaining all this to people who don't code: [ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md), three minutes.
-
-## How I work
-
-<picture>
-  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/work-en-dark.png">
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-en-dark-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/work-en-light-mobile.png">
-  <img src="assets/work-en-light.png" alt="Six steps. Something arrives. It is read as data, never as an order. The model proposes, seeing only what it needs. The program checks it. A person decides. It is done once, and it is written down.">
-</picture>
-
-Messages, orders, money and health data always wait for a person to approve them. Small things that can be undone run on their own only if that person has turned it on.
-
-I treat whatever comes from outside as data, not as instructions. An email can still fool a model, so the program limits what the model can do, and I check those limits with automated tests.
-
-In this video someone asks for something in the diary, the assistant warns of a clash and they choose what to do.
-
-https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
-
-<sub>The real application on a local copy, with invented data. The answers come from a real model, recorded separately.</sub>
-
-<details>
-<summary><b>Two attempts to fool it:</b> an instruction hidden in a message, and a fake technician.</summary>
-<br>
-
-https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
-
-</details>
+I studied systems and networks (ASIR, two years) and then did a seven-month internship at Kyndryl, between cloud security and the SOC. I like security, but AI is what I like most, and I'm looking for a job in either of the two. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez).
 
 ## Legium
 
-[Legium](https://legium.studio) is Daniel Alarcón and me. We make custom software that takes paperwork off a company: it prepares quotes, runs the diary, reminds you who to call back and fills in forms. The people who work there check it and decide.
+We write programs for people who do their quotes by hand, keep the diary on paper or fill in the same forms again and again. The first visit is free and we agree the price before starting. You can write to legium@legium.studio, and [this page](https://github.com/fernandoirun/case-studies/blob/main/cases/legium.md) tells you how we work and who does what.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/legium-en-dark.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/legium-en-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/legium-en-light-mobile.png">
-  <img src="assets/legium-en-light.png" alt="How an engagement works. We visit, for free. We sort it out: a trial with your data, you choose which task we start with, and you get a written plan with price and dates. We test it with you. Up and running: working software and a team that can use it. If you are not convinced at any step, we stop there.">
+  <img src="assets/legium-en-light.png" alt="How a job goes: a free visit, a trial with your data and a written plan, testing with you, and then live.">
 </picture>
 
-The price is fixed before we start. To ask for a visit, write to legium@legium.studio and tell us which paperwork takes up most of your time. How we work and who does what is on [the Legium page](https://github.com/fernandoirun/case-studies/blob/main/cases/legium.md).
+Three clients already use what we made for them. The code is private, so what you'll find in the pages below are the real screens with invented data.
 
-## Projects
+**[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)** is a beauty centre that did everything on paper. Now they use an app every day for the diary, the client cards and the numbers of the month, and it has an assistant they can talk to, write to or send a photo. I build it with [Daniel](https://github.com/DAJA24). The first version was his, and what I do now is the assistant, WhatsApp, the spoken replies and the releases.
 
-### Legium clients
-
-All three clients already work with what we built for them. The code is private, so each case explains the problem, the architecture, the decisions and who did what, with the real screens and invented data.
-
-- **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)**. An app for a beauty centre that ran on paper: diary, client cards, the month's numbers, and an assistant you can talk to, write to or send a photo. In daily use, and we keep developing it. Built together with [Daniel](https://github.com/DAJA24). *My part:* the assistant (the instructions it follows, what it can do and how it resists being fooled), WhatsApp, spoken replies and releases.
-- **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md)**. An electrical installer's technical office: quotes, certification paperwork, and hand sketches turned into clean diagrams. In use. Designed and built by Daniel. *My part:* helping with maintenance quoting, documentation and the commercial side.
-- **[Purchasing desk](https://github.com/fernandoirun/case-studies/blob/main/cases/purchasing-desk.md)** for a department of a vocational school. In use. Designed and built by Daniel. *My part:* some of the early flows, in n8n.
+For **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md)**, an electrical installer, the program does quotes and certification paperwork and turns the sketches they draw by hand into clean diagrams. Daniel designed and built that one and I help with the maintenance quotes, the documentation and the commercial side. The **[purchasing desk](https://github.com/fernandoirun/case-studies/blob/main/cases/purchasing-desk.md)** for a department of a vocational school is Daniel's too, except some of the first n8n flows, which are mine.
 
 <p>
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-today.png" width="145" alt="Ángela Díaz Estética: the day, with the next appointments"></a>
@@ -78,11 +35,32 @@ All three clients already work with what we built for them. The code is private,
   <a href="https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md"><img src="assets/angela-agenda.png" width="145" alt="The diary, one column per person"></a>
 </p>
 
-More: [our own back office, the website and ten short videos](https://github.com/fernandoirun/case-studies#readme).
+Ángela's assistant is a pine cone with glasses (Daniel first made it as a candle). In this video it gets a request for the diary and warns that two appointments clash. It's the real app on a local copy with invented data, and the model's answers were recorded separately.
 
-### My own projects (open code)
+https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
 
-- **[self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack)**. A service that answers a company's enquiries from its own server, and nothing goes out until a person approves it. On every change, the tests start it from nothing and attack it, and then they delete the data and restore it from a copy. The company is invented, and nobody uses it for real work yet.
+<details>
+<summary>Two attempts to trick it: an order hidden in a message, and a fake technician</summary>
+<br>
+
+https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
+
+</details>
+
+You can fool a model with a well written email, so the first thing I look at in an agent is what it can touch. Here messages, orders, money and health data wait until someone on the team says yes.
+
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/work-en-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-en-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/work-en-light-mobile.png">
+  <img src="assets/work-en-light.png" alt="The path of a request in six steps, from the moment it arrives until it is written down.">
+</picture>
+
+I also test them, which doesn't prove they're safe but it does find mistakes. The last time I wrote it down, on 9 December, the centre's assistant got 48 of 49 requests right, more than half of them made to trick it, and nothing leaked in the one it failed. I explain how I do all this in [a guide](https://github.com/fernandoirun/how-i-build-ai-agents), and there are [ten questions](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md) in it for people who don't code and are thinking about an agent for their company.
+
+## My projects
+
+[**self-hosted-automation-stack**](https://github.com/fernandoirun/self-hosted-automation-stack) is a whole server to answer the enquiries a company gets, with n8n, Postgres, a rules service in Python and a local model if you want one. It leaves the draft written and nothing goes out until someone approves it. The company is made up and nobody uses it for real yet. To see it running:
 
 ```bash
 git clone https://github.com/fernandoirun/self-hosted-automation-stack.git
@@ -93,22 +71,16 @@ cd self-hosted-automation-stack && ./stack up
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/stack-en-dark.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-en-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/stack-en-light-mobile.png">
-  <img src="assets/stack-en-light.png" alt="Architecture. Customers and the office come in through different Caddy doors. Behind it, on networks with no route to the internet, n8n moves the steps and asks a rules service in Python, an optional local model, the mail server and PostgreSQL, which keeps the order of the steps. Beside it, the panels and the backups.">
+  <img src="assets/stack-en-light.png" alt="Architecture: Caddy in front, n8n, a rules service in Python, an optional local model, mail and PostgreSQL.">
 </picture>
 
-And this is the workflow, as n8n shows it:
+<a href="https://github.com/fernandoirun/self-hosted-automation-stack#the-flow"><img src="assets/n8n-workflow.png" alt="The workflow as you see it in n8n"></a>
 
-<a href="https://github.com/fernandoirun/self-hosted-automation-stack#the-flow"><img src="assets/n8n-workflow.png" alt="The n8n workflow in four blocks: from outside, the model proposes, a person decides, it goes out once"></a>
+I made [**event-scout**](https://github.com/fernandoirun/event-scout) because I didn't want to look for AI and security events one by one. It reads 22 sources twice a day and shows me the ones I care about on my phone. The ones in the screenshot don't exist.
 
-- **[How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents)**. A guide in five short chapters: how a request works, skills, security, testing, and ten questions for any company.
-- **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. A demo that drafts email replies and cannot send any without a person's approval. The emails are invented and the sending is simulated.
-- **[husk](https://github.com/fernandoirun/husk)**. A small agent built from scratch, in under 800 source lines. By default it runs commands in a Docker container, and it logs every step.
-- **[ai-lab](https://github.com/fernandoirun/ai-lab)**. A kit to build and examine an agent in little time: four templates, scored cases and twelve attacks to see if it can be tricked. I made it for AI competitions and have not taken it to one yet.
-- **[event-scout](https://github.com/fernandoirun/event-scout)**. The app I use to find AI and security events. It reads 22 sources twice a day, respects the ones that do not want programs reading them, and drops whatever the model makes up. The events in the screenshots do not exist.
+<a href="https://github.com/fernandoirun/event-scout"><img src="assets/event-scout.png" alt="Four event-scout screens"></a>
 
-<a href="https://github.com/fernandoirun/event-scout"><img src="assets/event-scout.png" alt="Four event-scout screens with invented events: what I have signed up for, the month, one event and the courses"></a>
-
-- **[receipt-splitter](https://github.com/fernandoirun/receipt-splitter)** ([open it](https://fernandoirun.github.io/receipt-splitter/)). A shared-expenses app where people who don't drink don't pay for the wine. You photograph the receipt and tap a face to take that person off an item, and the tip follows what each one had. The phone itself reads the receipt. I still have to measure how well it reads real photos.
+[**receipt-splitter**](https://github.com/fernandoirun/receipt-splitter) is for dinners. You take a photo of the receipt, say who doesn't drink, and that person doesn't pay for the wine. You can [open it now](https://fernandoirun.github.io/receipt-splitter/), although I still have to measure how well it reads real photos.
 
 <p>
   <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
@@ -116,40 +88,45 @@ And this is the workflow, as n8n shows it:
   <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
 </p>
 
-### Security
+Smaller ones:
 
-- **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys)**. A Splunk app that notices when an AWS key is stolen, follows the keys and sessions the thief made with it, and gives the commands to switch them off. It is tested in a real Splunk, with 161 invented cases and with a theft that Splunk staged in 2018 for a competition, but it has never watched a real AWS account.
+- [husk](https://github.com/fernandoirun/husk), an agent from scratch in less than 800 lines of code
+- [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent), a demo that writes email replies and can't send any without permission (the sending is simulated)
+- [ai-lab](https://github.com/fernandoirun/ai-lab), the kit I want to take to AI competitions, with templates, scored cases and twelve attacks
+
+## Security
+
+The AWS and Azure projects are tested with an invented company and haven't run in a real account.
+
+[**stolen-aws-keys**](https://github.com/fernandoirun/stolen-aws-keys) is a Splunk app that tells you when somebody is using a stolen AWS key. It follows the keys and sessions the thief makes with it and gives you the commands to switch them off. Apart from my own cases, I tried it with a theft that Splunk staged in 2018 for a competition.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/aws-en-dark.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/aws-en-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/aws-en-light-mobile.png">
-  <img src="assets/aws-en-light.png" alt="The thief finds the photo key inside a Docker image. The key makes a session that lasts 36 hours and a new administrator called support-aws. That user has a key, used for servers in Sydney and an AI model, and a password, used to sign in and try to stop the logs. Everything ends up in one case, and a report says what to switch off.">
+  <img src="assets/aws-en-light.png" alt="The path of the thief, from a key inside a Docker image to a new administrator.">
 </picture>
 
-- **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline)**. Terraform for a 25-person company on Azure, so that one stolen password does not give away everything: administrators for a few hours only, sign-in rules, a private network and six alerts. It has never been applied to a real tenant. On every change, 145 mistakes are put in on purpose, one at a time, to check that the tests notice them.
+[**azure-zero-trust-baseline**](https://github.com/fernandoirun/azure-zero-trust-baseline) is the Azure of a company of 25 people written in Terraform, so that one stolen password doesn't open everything. To test it I break the configuration in 145 ways, one at a time, and see if the tests notice.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/azure-en-dark.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/azure-en-dark-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/azure-en-light-mobile.png">
-  <img src="assets/azure-en-light.png" alt="Somebody at work goes through Entra ID to reach the portal. The portal reaches documents and secrets over a private network, and another company only through a firewall. The logs go to Microsoft Sentinel, and a person decides.">
+  <img src="assets/azure-en-light.png" alt="Access to a portal in Azure: Entra ID in front, a private network behind it and the logs in Sentinel.">
 </picture>
 
-- **[husksec](https://github.com/fernandoirun/husksec)**. An agent for authorised security testing: its scanners only run against the targets listed in a file. No results published yet.
-- **[cybersecurity-home-lab](https://github.com/fernandoirun/cybersecurity-home-lab)**. Coursework for my degree: a virtual network with a pfSense firewall, an attacker's machine and a web server, and what I would change today.
+There's also a husk for authorised security testing, [husksec](https://github.com/fernandoirun/husksec), with no results published yet, and the [lab](https://github.com/fernandoirun/cybersecurity-home-lab) with pfSense and Kali that I built in class.
 
 ## Background
 
-- **Legium**, founder, with Daniel Alarcón. Madrid, since 2026.
-- **Kyndryl**, full-time internship, January to July 2026. About five months in Zero Trust security architecture for the cloud and two in the SOC.
-- **Systems and network administration** (ASIR, Spanish higher vocational degree), Madrid, 2024 to 2026. Final average 8.61 out of 10. Final project, a secure network architecture: 9.
-- **IT Specialist, Network Security** (Certiport, 2025). English B2.
+- Legium, founder, with Daniel Alarcón. Madrid, since 2026.
+- Kyndryl, full-time internship, January to July 2026. About five months in Zero Trust architecture for the cloud and two in the SOC.
+- ASIR, systems and network administration (Spanish higher vocational degree), Madrid, 2024 to 2026. Average 8.61 out of 10, and a 9 for the final project, a secure network.
+- IT Specialist, Network Security (Certiport, 2025). English B2.
 
-**Tools I use in real projects:** Python, FastAPI, SQLite, React and TypeScript, Claude Code, pytest, GitHub Actions, Git, Linux and Windows.
+For Legium I use Python, FastAPI, SQLite, React, TypeScript, Claude Code, pytest, GitHub Actions, Linux and Windows. In my own projects also Terraform, KQL, Splunk, the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus, Grafana and Ollama.
 
-**In my own repositories:** Terraform, KQL, Splunk (SPL), the Claude API, Docker, n8n, PostgreSQL, Caddy, Prometheus and Grafana, local models with Ollama.
+At Kyndryl I worked with Azure, Entra ID (PIM, Conditional Access), Wiz, Cortex XDR, Defender and MITRE ATT&CK.
 
-**From Kyndryl:** Microsoft Azure, Entra ID (PIM, Conditional Access, identity tiering), Wiz, Cortex XDR, Microsoft Defender, MITRE ATT&CK triage and incident write-ups.
-
-**Learning now:** AZ-900 and SC-300, Docker in depth, RAG, MCP.
+Now I'm studying for AZ-900 and SC-300, and learning Docker, RAG and MCP.
