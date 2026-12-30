@@ -7,19 +7,19 @@
   <img src="assets/hero-en-light.png" alt="Fernando Irún. AI agents and automation, with a security mindset. The AI proposes, a person decides. Beside it, an example with invented text: an enquiry, the AI's draft, three checks, and two buttons, send or don't send.">
 </picture>
 
-I'm Fernando, based in Madrid. I build **AI agents and automations for small businesses**, and I mostly look after the limits: what each agent may do, what it may not, and how that is checked.
+I'm Fernando and I live in Madrid. I build **AI agents and automations for small businesses**. I mostly work on what each agent is allowed to do, and on testing it.
 
-**I'm looking for a role** in AI engineering, cybersecurity or cloud security: [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez). **Do you run a business?** Go straight to [Legium](#legium), or write to legium@legium.studio.
+**I'm looking for a role** in AI engineering, cybersecurity or cloud security: [LinkedIn](https://www.linkedin.com/in/fernando-irun-de-fez). If you run a business, go straight to [Legium](#legium) or write to legium@legium.studio.
 
 I come from systems and security. I finished a higher vocational degree in systems and network administration (ASIR) in 2026 and did a seven-month full-time internship at Kyndryl, in cloud security architecture and in its security operations centre (SOC). That same year I founded [Legium](https://legium.studio) with Daniel Alarcón.
 
-## What I can do, and where to see it
+## Areas I work in
 
-- **Agents with limits, tested with attacks.** In the last recorded run (9 December 2026) on a beauty centre's assistant, 48 of 49 requests passed, a little over half of them attacks, and the one that failed leaked nothing. It is a smoke test, not a guarantee. → [How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents), the guide, and [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent), a demo you can run.
-- **Automation on your own server.** n8n, Postgres, Docker, backups that get restored and alerts that reach somebody. → [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack) comes up with one command.
-- **Assistants inside a business app.** Skills, spoken replies, WhatsApp and a shield against manipulation, on a base Daniel built. → [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md), with videos.
-- **Security.** At Kyndryl, identity and Zero Trust in Azure and incident triage in the SOC. That work is internal. What you can see is → [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline) and [stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys), both with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
-- **Explaining it to people who don't code.** → [Ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md), three minutes.
+- AI agents with limits, tested with attacks. A beauty centre's assistant passed 48 of 49 requests in the last recorded run (9 December 2026). A little over half were attacks, and the one that failed leaked nothing. It's only a smoke test, so it doesn't prove that the assistant is safe. I explain the method in [How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents), and [approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent) is a demo you can run.
+- Automation on your own server, with n8n, Postgres, Docker, alerts by email and backups that are restored in every test run. The example is [self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack), which comes up with one command.
+- Assistants inside a business app: skills, spoken replies, WhatsApp and a shield against manipulation, on a base Daniel built. You can see it in the videos of [Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md).
+- Security. At Kyndryl I worked on identity and Zero Trust in Azure and on incident triage in the SOC, but that work is internal. My public projects are [azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline) and [stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys), both with an invented company, [husksec](https://github.com/fernandoirun/husksec) and the [home lab](https://github.com/fernandoirun/cybersecurity-home-lab).
+- Explaining all this to people who don't code: [ten questions before you let an agent in](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/docs/en/5-for-companies.md), three minutes.
 
 ## How I work
 
@@ -30,19 +30,18 @@ I come from systems and security. I finished a higher vocational degree in syste
   <img src="assets/work-en-light.png" alt="Six steps. Something arrives. It is read as data, never as an order. The model proposes, seeing only what it needs. The program checks it. A person decides. It is done once, and it is written down.">
 </picture>
 
-1. **Some things always wait for a person.** A message, an order, money or health data. Small things that can be undone run on their own only if that person has turned it on.
-2. **Whatever comes from outside is data, not instructions.** An email can still fool a model, so what it can do is limited by the program, not by its good judgement.
+Messages, orders, money and health data always wait for a person to approve them. Small things that can be undone run on their own only if that person has turned it on.
 
-I code with AI every day, with Claude Code. I decide what the program has to do and what it must never do, and the automated tests are how I know it does.
+I treat whatever comes from outside as data, not as instructions. An email can still fool a model, so the program limits what the model can do, and I check those limits with automated tests.
 
-**Watch it work.** Someone asks for something in the diary, the assistant warns of a clash, and they decide.
+In this video someone asks for something in the diary, the assistant warns of a clash and they choose what to do.
 
 https://github.com/user-attachments/assets/54afb69f-d9da-4563-99f3-ce93bbec668b
 
 <sub>The real application on a local copy, with invented data. The answers come from a real model, recorded separately.</sub>
 
 <details>
-<summary><b>Someone tries to fool it, twice.</b> An instruction hidden in a message, and a fake technician.</summary>
+<summary><b>Two attempts to fool it:</b> an instruction hidden in a message, and a fake technician.</summary>
 <br>
 
 https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
@@ -51,9 +50,7 @@ https://github.com/user-attachments/assets/01f33c5a-8e6c-4a89-8240-4850df000877
 
 ## Legium
 
-At [Legium](https://legium.studio) there are two of us, Daniel Alarcón and me. **We take on the work nobody wants to do**, so the company can spend its time on its business and its customers.
-
-How? With custom software that prepares quotes, runs the diary, reminds you who to call back and fills in forms. The people who work there check it and decide.
+[Legium](https://legium.studio) is Daniel Alarcón and me. We make custom software that takes paperwork off a company: it prepares quotes, runs the diary, reminds you who to call back and fills in forms. The people who work there check it and decide.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/legium-en-dark.png">
@@ -62,13 +59,13 @@ How? With custom software that prepares quotes, runs the diary, reminds you who 
   <img src="assets/legium-en-light.png" alt="How an engagement works. We visit, for free. We sort it out: a trial with your data, you choose which task we start with, and you get a written plan with price and dates. We test it with you. Up and running: working software and a team that can use it. If you are not convinced at any step, we stop there.">
 </picture>
 
-The price is fixed before we start. To ask for a visit, write to legium@legium.studio and tell us which paperwork takes up most of your time. [What Legium is, and who does what](https://github.com/fernandoirun/case-studies/blob/main/cases/legium.md)
+The price is fixed before we start. To ask for a visit, write to legium@legium.studio and tell us which paperwork takes up most of your time. How we work and who does what is on [the Legium page](https://github.com/fernandoirun/case-studies/blob/main/cases/legium.md).
 
 ## Projects
 
-### With Legium, for clients
+### Legium clients
 
-All three clients already work with what we built for them. The code is private: each case tells the problem, the architecture, the decisions and who did what, with the real screens on invented data.
+All three clients already work with what we built for them. The code is private, so each case explains the problem, the architecture, the decisions and who did what, with the real screens and invented data.
 
 - **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.md)**. An app for a beauty centre that ran on paper: diary, client cards, the month's numbers, and an assistant you can talk to, write to or send a photo. In daily use, and we keep developing it. Built together with [Daniel](https://github.com/DAJA24). *My part:* the assistant (the instructions it follows, what it can do and how it resists being fooled), WhatsApp, spoken replies and releases.
 - **[Maxwell](https://github.com/fernandoirun/case-studies/blob/main/cases/maxwell.md)**. An electrical installer's technical office: quotes, certification paperwork, and hand sketches turned into clean diagrams. In use. Designed and built by Daniel. *My part:* helping with maintenance quoting, documentation and the commercial side.
@@ -83,9 +80,9 @@ All three clients already work with what we built for them. The code is private:
 
 More: [our own back office, the website and ten short videos](https://github.com/fernandoirun/case-studies#readme).
 
-### Mine, with the code open
+### My own projects (open code)
 
-- **[self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack)**. A service that answers a company's enquiries from its own server, and nothing goes out until a person approves it. On every change it is brought up from nothing, attacked, destroyed and restored. The company is invented, and nobody uses it for real work yet.
+- **[self-hosted-automation-stack](https://github.com/fernandoirun/self-hosted-automation-stack)**. A service that answers a company's enquiries from its own server, and nothing goes out until a person approves it. On every change, the tests start it from nothing and attack it, and then they delete the data and restore it from a copy. The company is invented, and nobody uses it for real work yet.
 
 ```bash
 git clone https://github.com/fernandoirun/self-hosted-automation-stack.git
@@ -103,9 +100,9 @@ And this is the workflow, as n8n shows it:
 
 <a href="https://github.com/fernandoirun/self-hosted-automation-stack#the-flow"><img src="assets/n8n-workflow.png" alt="The n8n workflow in four blocks: from outside, the model proposes, a person decides, it goes out once"></a>
 
-- **[How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents)**. A guide in five short chapters: what the AI decides and what it does not, skills, security, testing, and ten questions for any company.
-- **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. A demo that drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending.
-- **[husk](https://github.com/fernandoirun/husk)**. A minimal agent built from scratch, in under 800 lines. It runs commands in an isolated container and logs every step.
+- **[How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents)**. A guide in five short chapters: how a request works, skills, security, testing, and ten questions for any company.
+- **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. A demo that drafts email replies and cannot send any without a person's approval. The emails are invented and the sending is simulated.
+- **[husk](https://github.com/fernandoirun/husk)**. A small agent built from scratch, in under 800 source lines. By default it runs commands in a Docker container, and it logs every step.
 - **[ai-lab](https://github.com/fernandoirun/ai-lab)**. A kit to build and examine an agent in little time: four templates, scored cases and twelve attacks to see if it can be tricked. I made it for AI competitions and have not taken it to one yet.
 - **[event-scout](https://github.com/fernandoirun/event-scout)**. The app I use to find AI and security events. It reads 22 sources twice a day, respects the ones that do not want programs reading them, and drops whatever the model makes up. The events in the screenshots do not exist.
 
@@ -113,7 +110,7 @@ And this is the workflow, as n8n shows it:
 
 ### Security
 
-- **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys)**. A Splunk app that notices when an AWS key is stolen, follows the keys and sessions the thief made with it, and gives the commands to switch them off. It is tested in a real Splunk, with 161 invented cases and with a theft that Splunk staged in 2018 for a competition. It has never watched a real AWS account.
+- **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys)**. A Splunk app that notices when an AWS key is stolen, follows the keys and sessions the thief made with it, and gives the commands to switch them off. It is tested in a real Splunk, with 161 invented cases and with a theft that Splunk staged in 2018 for a competition, but it has never watched a real AWS account.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/aws-en-dark.png">
@@ -122,7 +119,7 @@ And this is the workflow, as n8n shows it:
   <img src="assets/aws-en-light.png" alt="The thief finds the photo key inside a Docker image. The key makes a session that lasts 36 hours and a new administrator called support-aws. That user has a key, used for servers in Sydney and an AI model, and a password, used to sign in and try to stop the logs. Everything ends up in one case, and a report says what to switch off.">
 </picture>
 
-- **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline)**. Terraform for a 25-person company on Azure, so that one stolen password does not give away everything: administrators for a few hours only, sign-in rules, a private network and six alerts. It has never been applied to a real tenant. What it does do is break itself on purpose, 145 times on every change, to check that the tests notice.
+- **[azure-zero-trust-baseline](https://github.com/fernandoirun/azure-zero-trust-baseline)**. Terraform for a 25-person company on Azure, so that one stolen password does not give away everything: administrators for a few hours only, sign-in rules, a private network and six alerts. It has never been applied to a real tenant. On every change, 145 mistakes are put in on purpose, one at a time, to check that the tests notice them.
 
 <picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/azure-en-dark.png">
@@ -138,7 +135,7 @@ And this is the workflow, as n8n shows it:
 <summary><b>In development:</b> a shared-expenses app where people who don't drink don't pay for the drinks.</summary>
 <br>
 
-You photograph the receipt and split it item by item: tap a face and that person stops paying for it, and, with one tap, the people who don't drink pay nothing towards the alcohol. Tax, tip and discounts follow what each person ordered. No account, no ads, and the receipt is read on the phone itself. Still to do: measuring how well it reads real photos.
+You photograph the receipt and split it item by item: tap a face and that person stops paying for it, and, with one tap, the people who don't drink pay nothing towards the alcohol. Tax, tip and discounts follow what each person ordered. It has no accounts or ads, and the phone itself reads the receipt. I still have to measure how well it reads real photos.
 
 <p>
   <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
