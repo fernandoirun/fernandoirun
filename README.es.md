@@ -106,6 +106,10 @@ Y este es el flujo, tal como se ve en n8n:
 - **[Cómo construyo agentes de IA](https://github.com/fernandoirun/how-i-build-ai-agents/blob/main/README.es.md)**. Una guía en cinco capítulos cortos: qué decide la IA y qué no, habilidades, seguridad, pruebas y diez preguntas para cualquier empresa.
 - **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent/blob/main/README.es.md)**. Una demo que prepara respuestas de correo y no puede enviar ninguna sin el visto bueno de una persona. Correos inventados y envío simulado.
 - **[husk](https://github.com/fernandoirun/husk)**. Un agente mínimo hecho desde cero, en menos de 800 líneas. Ejecuta las órdenes en un contenedor aislado y deja registrado cada paso.
+- **[ai-lab](https://github.com/fernandoirun/ai-lab/blob/main/README.es.md)**. Un kit para montar y examinar un agente en poco tiempo: cuatro plantillas, casos con nota y doce ataques para ver si se deja engañar. Lo hice para competiciones de IA y todavía no lo he llevado a ninguna.
+- **[event-scout](https://github.com/fernandoirun/event-scout/blob/main/README.es.md)**. La app con la que me entero de los eventos de IA y ciberseguridad. Lee 22 fuentes dos veces al día, respeta a las que no quieren que las lea un programa y quita lo que el modelo se inventa. Los eventos de las capturas no existen.
+
+<a href="https://github.com/fernandoirun/event-scout/blob/main/README.es.md"><img src="assets/event-scout.png" alt="Cuatro pantallas de event-scout con eventos inventados: a qué estoy apuntado, el mes, un evento y los cursos"></a>
 
 ### Seguridad
 

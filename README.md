@@ -106,6 +106,10 @@ And this is the workflow, as n8n shows it:
 - **[How I build AI agents](https://github.com/fernandoirun/how-i-build-ai-agents)**. A guide in five short chapters: what the AI decides and what it does not, skills, security, testing, and ten questions for any company.
 - **[approval-inbox-agent](https://github.com/fernandoirun/approval-inbox-agent)**. A demo that drafts email replies and cannot send any without a person's approval. Invented emails, simulated sending.
 - **[husk](https://github.com/fernandoirun/husk)**. A minimal agent built from scratch, in under 800 lines. It runs commands in an isolated container and logs every step.
+- **[ai-lab](https://github.com/fernandoirun/ai-lab)**. A kit to build and examine an agent in little time: four templates, scored cases and twelve attacks to see if it can be tricked. I made it for AI competitions and have not taken it to one yet.
+- **[event-scout](https://github.com/fernandoirun/event-scout)**. The app I use to find AI and security events. It reads 22 sources twice a day, respects the ones that do not want programs reading them, and drops whatever the model makes up. The events in the screenshots do not exist.
+
+<a href="https://github.com/fernandoirun/event-scout"><img src="assets/event-scout.png" alt="Four event-scout screens with invented events: what I have signed up for, the month, one event and the courses"></a>
 
 ### Security
 
