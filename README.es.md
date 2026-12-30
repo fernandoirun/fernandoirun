@@ -22,7 +22,7 @@ Hacemos programas para quien prepara los presupuestos a mano, lleva la agenda en
   <img src="assets/legium-es-light.png" alt="Cómo es un encargo: visita gratis, prueba con tus datos y plan por escrito, pruebas contigo y puesta en marcha.">
 </picture>
 
-Tenemos tres clientes que ya lo usan. El código es privado, y en las fichas están las pantallas de verdad con datos inventados.
+Tres clientes ya usan lo que les hemos hecho. El código es privado, y en las fichas están las pantallas de verdad con datos inventados.
 
 **[Ángela Díaz Estética](https://github.com/fernandoirun/case-studies/blob/main/cases/angela-diaz-estetica.es.md)** es un centro de estética que lo llevaba todo en papel. Ahora usan a diario una aplicación con la agenda, las fichas y los números del mes, y un asistente al que le hablan, le escriben o le mandan una foto. La hacemos entre [Daniel](https://github.com/DAJA24) y yo: él hizo la primera versión y yo llevo el asistente, WhatsApp, las respuestas habladas y las versiones que van saliendo.
 
