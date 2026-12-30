@@ -129,4 +129,4 @@ For Legium I use Python, FastAPI, SQLite, React, TypeScript, Claude Code, pytest
 
 At Kyndryl I worked with Azure, Entra ID (PIM, Conditional Access), Wiz, Cortex XDR, Defender and MITRE ATT&CK.
 
-Now I'm studying for AZ-900 and SC-300, and learning Docker, RAG and MCP.
+Right now I'm learning Docker, RAG and MCP, and going through AZ-900 and SC-300.
