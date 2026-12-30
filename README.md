@@ -108,6 +108,14 @@ And this is the workflow, as n8n shows it:
 
 <a href="https://github.com/fernandoirun/event-scout"><img src="assets/event-scout.png" alt="Four event-scout screens with invented events: what I have signed up for, the month, one event and the courses"></a>
 
+- **[receipt-splitter](https://github.com/fernandoirun/receipt-splitter)** ([open it](https://fernandoirun.github.io/receipt-splitter/)). A shared-expenses app where people who don't drink don't pay for the wine. You photograph the receipt and tap a face to take that person off an item, and the tip follows what each one had. The phone itself reads the receipt. I still have to measure how well it reads real photos.
+
+<p>
+  <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
+  <img src="assets/split-by-item.png" width="32%" alt="The receipt, item by item, with a face for each person">
+  <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
+</p>
+
 ### Security
 
 - **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys)**. A Splunk app that notices when an AWS key is stolen, follows the keys and sessions the thief made with it, and gives the commands to switch them off. It is tested in a real Splunk, with 161 invented cases and with a theft that Splunk staged in 2018 for a competition, but it has never watched a real AWS account.
@@ -130,20 +138,6 @@ And this is the workflow, as n8n shows it:
 
 - **[husksec](https://github.com/fernandoirun/husksec)**. An agent for authorised security testing: its scanners only run against the targets listed in a file. No results published yet.
 - **[cybersecurity-home-lab](https://github.com/fernandoirun/cybersecurity-home-lab)**. Coursework for my degree: a virtual network with a pfSense firewall, an attacker's machine and a web server, and what I would change today.
-
-<details>
-<summary><b>In development:</b> a shared-expenses app where people who don't drink don't pay for the drinks.</summary>
-<br>
-
-You photograph the receipt and split it item by item: tap a face and that person stops paying for it, and, with one tap, the people who don't drink pay nothing towards the alcohol. Tax, tip and discounts follow what each person ordered. It has no accounts or ads, and the phone itself reads the receipt. I still have to measure how well it reads real photos.
-
-<p>
-  <img src="assets/who-doesnt-drink.png" width="32%" alt="Who doesn't drink? One switch per person">
-  <img src="assets/split-by-item.png" width="32%" alt="The receipt, item by item, with a face for each person">
-  <img src="assets/totals.png" width="32%" alt="What each person owes, with the tip shared in proportion">
-</p>
-
-</details>
 
 ## Background
 

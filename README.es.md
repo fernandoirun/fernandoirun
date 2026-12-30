@@ -108,6 +108,14 @@ Y este es el flujo, tal como se ve en n8n:
 
 <a href="https://github.com/fernandoirun/event-scout/blob/main/README.es.md"><img src="assets/event-scout.png" alt="Cuatro pantallas de event-scout con eventos inventados: a qué estoy apuntado, el mes, un evento y los cursos"></a>
 
+- **[receipt-splitter](https://github.com/fernandoirun/receipt-splitter/blob/main/README.es.md)** ([abrirla](https://fernandoirun.github.io/receipt-splitter/)). Una app de gastos compartidos en la que quien no bebe no paga el vino. Le haces una foto al ticket, tocas una cara para quitar a esa persona de un producto y la propina va según lo que ha tomado cada uno. El ticket se lee en el propio móvil. Me falta medir cuánto acierta con fotos reales.
+
+<p>
+  <img src="assets/who-doesnt-drink.png" width="32%" alt="¿Quién no bebe? Un interruptor por persona">
+  <img src="assets/split-by-item.png" width="32%" alt="El ticket, producto a producto, con una cara por persona">
+  <img src="assets/totals.png" width="32%" alt="Lo que le toca a cada uno, con la propina en proporción">
+</p>
+
 ### Seguridad
 
 - **[stolen-aws-keys](https://github.com/fernandoirun/stolen-aws-keys/blob/main/README.es.md)**. Una app para Splunk que detecta el robo de una clave de AWS, sigue las claves y las sesiones que el ladrón ha creado con ella y da las órdenes para desactivarlas. Está probada en un Splunk de verdad, con 161 casos inventados y con un robo que Splunk preparó en 2018 para una competición, pero nunca ha vigilado una cuenta de AWS real.
@@ -130,20 +138,6 @@ Y este es el flujo, tal como se ve en n8n:
 
 - **[husksec](https://github.com/fernandoirun/husksec)**. Un agente para pruebas de seguridad autorizadas: sus escáneres solo se lanzan contra los objetivos apuntados en un fichero. Aún no hay resultados publicados.
 - **[cybersecurity-home-lab](https://github.com/fernandoirun/cybersecurity-home-lab/blob/main/README.es.md)**. Trabajo de clase de ASIR: una red virtual con un cortafuegos pfSense, una máquina atacante y un servidor web, y lo que hoy cambiaría.
-
-<details>
-<summary><b>En desarrollo:</b> una aplicación de gastos compartidos en la que quien no bebe no paga las copas.</summary>
-<br>
-
-Le haces una foto al ticket y lo repartes artículo por artículo: tocas una cara y esa persona ya no lo paga, y con un solo toque quien no bebe deja de pagar el alcohol. El IVA, la propina y los descuentos van según lo que ha pedido cada uno. No tiene cuentas ni anuncios, y el ticket se lee en el propio móvil. Me falta medir cuánto acierta con fotos reales.
-
-<p>
-  <img src="assets/who-doesnt-drink.png" width="32%" alt="¿Quién no bebe? Un interruptor por persona">
-  <img src="assets/split-by-item.png" width="32%" alt="El ticket, producto a producto, con una cara por persona">
-  <img src="assets/totals.png" width="32%" alt="Lo que le toca a cada uno, con la propina en proporción">
-</p>
-
-</details>
 
 ## Trayectoria
 
